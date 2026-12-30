@@ -1,0 +1,3 @@
+# Pre-publication only. Enable indexing after final deployment acceptance.
+User-agent: *
+Disallow: /
